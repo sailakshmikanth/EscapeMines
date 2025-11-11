@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="true" />
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="com.example.escapeminesserver.BIND_GAME_SERVICE" />
+
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/app_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/app_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EscapeMines">
+        <activity
+            android:name=".Activities.DashBoard.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activities.DashBoard.HomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+
+
+        </activity>
+        <activity
+            android:name=".Activities.Login_Signup.RegisterActivity"
+            android:exported="true">
+
+        </activity>
+        <activity
+            android:name=".Activities.GamePage.GameActivity"
+            android:exported="true">
+
+
+        </activity>
+        <activity
+            android:name=".Activities.Login_Signup.LoginActivity"
+            android:exported="true">
+
+
+
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+    </application>
+
+</manifest>

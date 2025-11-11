@@ -1,0 +1,133 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+   android:padding="10dp">
+
+    <com.example.escapeminesclient.GameLogic.GameView
+        android:id="@+id/gameView"
+        android:layout_marginTop="45dp"
+        android:layout_marginLeft="18dp"
+        android:layout_marginRight="18dp"
+        android:layout_marginBottom="5dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/controlLayout"
+        android:layout_alignParentTop="true"/>
+
+
+    <!-- Direction Controls -->
+
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" >
+
+        <ImageView
+            android:id="@+id/pause"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginEnd="351dp"
+            android:translationX="320dp"
+            android:src="@drawable/pause" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/controlLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:layout_centerHorizontal="true"
+        android:gravity="center"
+        android:layout_marginTop="5dp">
+
+        <!-- Control Buttons -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginRight="32dp">
+
+            <ImageView
+                android:id="@+id/btnUp"
+                android:src="@drawable/up_image"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/btnLeft"
+                    android:src="@drawable/left_image"
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="15dp" />
+
+                <ImageView
+                    android:id="@+id/btnRight"
+                    android:src="@drawable/right_image"
+                    android:layout_width="80dp"
+                    android:layout_height="65dp"
+                    android:layout_marginLeft="8dp" />
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/btnDown"
+                android:src="@drawable/down_image"
+                android:layout_width="80dp"
+                android:layout_height="45dp"
+                android:layout_marginTop="8dp"
+                android:layout_gravity="center_horizontal" />
+        </LinearLayout>
+
+        <!-- Speed Control -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginLeft="32dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Speed"
+                android:textSize="25dp"
+                android:textColor="@color/white"
+                android:padding="5dp"
+                />
+
+            <!-- Increase Speed -->
+            <ImageView
+                android:id="@+id/btnSpeedUp"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/up_image"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Current Speed Text -->
+            <TextView
+                android:id="@+id/speedValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1"
+                android:textSize="18sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Decrease Speed -->
+            <ImageView
+                android:id="@+id/btnSpeedDown"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/down_image" />
+        </LinearLayout>
+
+    </LinearLayout>
+</RelativeLayout>
